@@ -1,0 +1,6 @@
+matplotlib>=3.8
+numpy>=1.26
+pandas>=2.1
+requests>=2.31
+beautifulsoup4>=4.12
+urllib3>=2.0
